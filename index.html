@@ -1,0 +1,127 @@
+<!doctype html>
+
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>For Anastasiya, Written in the Stars</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#f5e9d8;--gold:#d4b983;--muted:rgba(255,255,255,0.65)}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;}
+    body{background:#000;overflow:hidden;color:var(--accent);}
+    .stars{position:fixed;inset:0;background:radial-gradient(ellipse at bottom,#00121a 0%, rgba(0,0,0,0) 60%),transparent;}
+    .star{position:absolute;background:white;border-radius:50%;opacity:0.9;filter:blur(0.2px);}
+    .vignette{position:fixed;inset:0;box-shadow:inset 0 0 120px rgba(0,0,0,0.6);pointer-events:none}.container{position:relative;z-index:10;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px}
+.card{width:100%;max-width:920px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:20px;padding:40px;box-shadow:0 10px 50px rgba(0,0,0,0.7);backdrop-filter:blur(8px);border:1px solid rgba(212,185,131,0.06)}
+
+h1{font-family:'Playfair Display',serif;font-size:40px;margin:4px 0;color:var(--gold);letter-spacing:0.6px}
+h2{font-family:'Playfair Display',serif;font-size:22px;margin:0 0 16px;color:var(--accent);font-weight:700}
+p.lead{font-size:17px;line-height:1.8;color:var(--accent);margin:14px 0}
+
+.quote{font-style:italic;color:var(--muted);border-left:3px solid rgba(212,185,131,0.12);padding-left:12px;margin:18px 0}
+
+.signature{margin-top:28px;text-align:right;font-weight:600;color:var(--gold);font-size:18px}
+
+.meta{display:flex;gap:12px;align-items:center;color:var(--muted);font-size:14px;margin-bottom:12px}
+
+.controls{display:flex;gap:12px;margin-top:22px}
+.btn{background:transparent;border:1px solid rgba(212,185,131,0.14);padding:8px 14px;border-radius:10px;color:var(--accent);cursor:pointer;font-weight:600;transition:0.2s}
+.btn:hover{transform:translateY(-2px)}
+
+footer{margin-top:20px;color:rgba(255,255,255,0.45);font-size:14px;text-align:center}
+
+.fade{opacity:0;transform:translateY(12px);transition:all 900ms cubic-bezier(.2,.9,.22,1)}
+.fade.show{opacity:1;transform:none}
+
+@media (max-width:640px){h1{font-size:30px} h2{font-size:18px} .card{padding:28px}}
+
+  </style>
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+  <div class="vignette"></div>
+  <div class="container">
+    <div class="card">
+      <div class="meta fade" id="meta">For Anastasiya — Written in the Stars • 13.11.2024</div>
+      <h1 class="fade" id="title">Для Анастасии — между звёздами</h1>
+      <h2 class="fade" id="subtitle">Любовь, запечатленная в созвездиях</h2><p class="lead fade" id="intro">В ночь 13 ноября 2024 года две галактики встретились. С тех пор твое имя мягко шепчется по бескрайнему небу, и каждую звезду я вижу как отражение твоей души.</p>
+
+  <div class="quote fade" id="herMessage">
+    <strong>Anastasiya wrote:</strong>
+    <p>"First of all, one of the most basic thoughts is that I can't stop thinking about you all the time, you're constantly in my thoughts and I can't do anything with these, I worry about you all the time...<br>
+    Я жду твоих сообщений, и каждый раз улыбаюсь, даже если пытаюсь это скрыть. Я хочу видеть тебя, слышать тебя, чувствовать. Я не хочу, чтобы это кончилось."</p>
+  </div>
+
+  <div class="fade" id="hisMessage">
+    <h2>От Yiğit</h2>
+    <p class="lead">Ты появилась в моей жизни как тихая искра — и сожгла всё, что я думал о любви. Между нами тысячи километров, но я чувствую твоё тепло даже среди космоса. Каждую ночь, глядя на звезды, я шепчу твоё имя, и они откликаются мягким сиянием. Anastasiya, ты моя тишина, моя буря, и моё любимое безумие. Каждая комета напоминает мне твои глаза, каждое созвездие — твою улыбку. Ты — свет, который направляет меня в темноте.</p>
+    <p class="lead">И если вселенная слышит меня, я прошу её беречь тебя так же, как я храню твое имя в каждом мерцающем свете. Even if the distance is infinite, the stars connect us, whispering our story across galaxies.</p>
+  </div>
+
+  <div class="fade" id="closing">
+    <p class="lead">Когда ты сегодня посмотришь на ночное небо, знай — каждая звезда помнит нас, наш смех, наши мечты, и я шепчу тебе через свет Вселенной.</p>
+    <div class="signature">From the man who whispers your name to the stars.<br><small>— Yiğit ♥ Anastasiya</small></div>
+  </div>
+
+  <div class="controls fade" id="controls">
+    <button class="btn" id="playBtn">▶ Play music</button>
+    <button class="btn" id="stopBtn">⏸ Pause</button>
+    <button class="btn" id="downloadBtn">⬇ Download as PDF</button>
+  </div>
+
+  <footer class="fade" id="footer">Open this page together under the same sky, feeling the stars between our hearts.</footer>
+
+  <div id="audioWrap" style="display:none">
+    <iframe id="ytplayer" width="0" height="0" src="https://www.youtube.com/embed/BboMpayJomw?enablejsapi=1&controls=0&rel=0&showinfo=0&autoplay=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+  </div>
+</div>
+
+  </div>  <script>
+    const starsEl = document.getElementById('stars');
+    const STAR_COUNT = 180;
+    const vw = Math.max(document.documentElement.clientWidth || 0, window.innerWidth || 0);
+    const vh = Math.max(document.documentElement.clientHeight || 0, window.innerHeight || 0);
+
+    function rand(min,max){return Math.random()*(max-min)+min}
+    for(let i=0;i<STAR_COUNT;i++){
+      const s = document.createElement('div');
+      s.className='star';
+      const size = Math.round(rand(0.6,3.2));
+      s.style.width = size+'px'; s.style.height = size+'px';
+      s.style.left = Math.floor(rand(0,vw))+'px';
+      s.style.top = Math.floor(rand(0,vh))+'px';
+      s.style.opacity = rand(0.3,0.95);
+      s.style.transform = 'translateZ(0)';
+      starsEl.appendChild(s);
+      (function(el){
+        const t = rand(2000,8000);
+        el.animate([{opacity:el.style.opacity},{opacity:rand(0.2,1)}],{duration:t,iterations:Infinity,direction:'alternate'});
+      })(s);
+    }
+
+    const fades = document.querySelectorAll('.fade');
+    let delay = 400;
+    fades.forEach((el,i)=>{
+      setTimeout(()=>el.classList.add('show'), delay + i*400);
+    });
+
+    const playBtn = document.getElementById('playBtn');
+    const stopBtn = document.getElementById('stopBtn');
+    const yt = document.getElementById('ytplayer');
+    let player;
+
+    function onYouTubeIframeAPIReady(){
+      player = new YT.Player('ytplayer', {events:{'onReady':()=>{}}});
+    }
+
+    let tag = document.createElement('script');
+    tag.src = "https://www.youtube.com/iframe_api";
+    document.body.appendChild(tag);
+
+    playBtn.addEventListener('click', ()=>{if(player && player.playVideo) player.playVideo(); else window.open('https://www.youtube.com/watch?v=BboMpayJomw','_blank');});
+    stopBtn.addEventListener('click', ()=>{ if(player && player.pauseVideo) player.pauseVideo(); });
+    const downloadBtn = document.getElementById('downloadBtn');
+    downloadBtn.addEventListener('click', ()=>{ window.print(); });
+  </script></body>
+</html>
